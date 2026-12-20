@@ -101,7 +101,9 @@ public class OriginalTerrainHeightMapManager implements Listener {
             Material.PURPLE_TERRACOTTA,
             Material.RED_TERRACOTTA,
             Material.WHITE_TERRACOTTA,
-            Material.YELLOW_TERRACOTTA
+            Material.YELLOW_TERRACOTTA,
+            Material.SULFUR,
+            Material.CINNABAR
     };
     static final String[] BLACKLISTED_WORLDS = {
             "minecraft:the_nether"

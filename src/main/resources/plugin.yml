@@ -2,7 +2,7 @@ name: BigStatics
 version: '${version}'
 
 main: me.moos.bigStatics.BigStatics
-api-version: '26.1.2'
+api-version: '26.3'
 folia-supported: true
 load: STARTUP
 
